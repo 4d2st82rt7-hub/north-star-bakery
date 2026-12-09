@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p>North Star Bakery</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <h1 id="home-title">Welcome to North Star Bakery</h1>
+        <p>Stop in for fresh bread, a pastry on the way to work, or something sweet to share.</p>
+        <a class="button" href="products.html">Browse breads, pastries, and cakes</a>
+      </div>
+      <img class="hero-image" src="assets/bakery-storefront_c.png" width="300"
+        alt="Bakery storefront with shelves of bread and pastries in the window">
+    </section>
+
+    <section aria-labelledby="known-for">
+      <h2 id="known-for">What we’re known for</h2>
+      <p>We bake crusty loaves, buttery pastries, and cakes for neighborhood celebrations. Pick up something from the case or ask us to set an order aside.</p>
+    </section>
+
+    <section aria-labelledby="weekly-feature">
+      <h2 id="weekly-feature">This week’s feature</h2>
+      <p>Build a cookie box with chocolate chip, iced, and assorted bakery cookies. It’s an easy treat to bring to a meeting or share with family.</p>
+      <picture>
+        <source media="(max-width: 40rem)"
+          srcset="assets/bakery-feature-small_c.png">
+        <img src="assets/bakery-feature-large_c.png"
+          alt="Trays of assorted cookies, including chocolate chip and iced cookies, in the bakery case">
+      </picture>
+    </section>
+
+    <section aria-labelledby="visit">
+      <h2 id="visit">Plan a visit</h2>
+      <p>Find us on Main Street near the neighborhood square. We’re open Tuesday through Friday, 7 a.m. to 3 p.m., and Saturday, 8 a.m. to 2 p.m.</p>
+      <p><a href="contact.html#visit">See all hours and location details</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>North Star Bakery · Main Street</p>
+  </footer>
+</body>
+</html>
