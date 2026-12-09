@@ -260,3 +260,29 @@ textarea {
     align-items: flex-start;
   }
 }
+
+.saved-items {
+  padding-inline-start: 1.5rem;
+}
+
+#preorder-status,
+#request-status,
+.field-error {
+  color: var(--brown);
+  font-weight: bold;
+}
+
+.field-error:not([hidden]) {
+  display: block;
+  margin-top: 0.25rem;
+}
+
+[aria-invalid="true"] {
+  outline: 2px solid var(--brown);
+  outline-offset: 2px;
+}
+
+button[data-saved="true"] {
+  background: var(--peach);
+  color: var(--brown);
+}

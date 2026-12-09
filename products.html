@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products - North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="preorder-list.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,6 +23,13 @@
   <main class="page">
     <h1>Breads, pastries, and cakes</h1>
     <p>Find something for breakfast, the dinner table, or your next gathering. Prices are estimates and depend on size and selection.</p>
+
+    <section id="preorder-list" aria-labelledby="preorder-title" hidden>
+      <h2 id="preorder-title">Saved for preorder</h2>
+      <p>Save items from the menu below to plan your next pickup.</p>
+      <p id="preorder-status" role="status" aria-atomic="true"></p>
+      <ul id="saved-items" class="saved-items" aria-label="Saved bakery items"></ul>
+    </section>
 
     <section aria-labelledby="breads">
       <h2 id="breads">Breads</h2>
